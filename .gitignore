@@ -1,0 +1,11 @@
+node_modules/
+.env
+.env.*
+!.env.example
+dist/
+coverage/
+logs/
+*.log
+chat-history.json
+todos.json
+*.bundle
